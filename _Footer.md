@@ -1,1 +1,1 @@
-footer
+Safe box is Secure if user device is not root
