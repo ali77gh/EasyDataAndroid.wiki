@@ -1,5 +1,3 @@
-# BitmapRepo
-
 make bitmap repository object like
 ~~~java
 BitmapRepo bitmapRepo = new BitmapRepo(this, GRepo.Mode.LOCAL);
@@ -28,7 +26,7 @@ for get list of saved bitmaps
 List<File> files = bitmapRepo.GetAll();
 ~~~
 
-for remove all saved bitmaps:(<b>be careful</b> when you are using this on EXTERNAL mode)
+for remove all saved bitmaps:(<b>becareful</b> when you are using this on EXTERNAL mode)
 ~~~java
 bitmapRepo.RemoveAll();
 ~~~
