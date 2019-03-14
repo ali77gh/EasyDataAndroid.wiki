@@ -7,7 +7,8 @@ this tools provide <b> Read , Write Delete </b> for you with <b> Sync or Async <
 [String repository](https://github.com/ali77gh/EasyDataAndroid/wiki/StringRepo) save string as .txt file <br>
 [Object repository](https://github.com/ali77gh/EasyDataAndroid/wiki/ObjectRepo) save object as .json file (its usfull for export config,settings and...)<br>
 
-# data base tools
-KeyValDb comming soon..
+# database tools
+[KeyValDb](https://github.com/ali77gh/EasyDataAndroid/wiki/keyValDb) <br>
+[GenericDAO](https://github.com/ali77gh/EasyDataAndroid/wiki/genericDAO) recomended<br>
 # safebox
 [Safe box](https://github.com/ali77gh/EasyDataAndroid/wiki/safebox) for saveing passwords and other sensitive date <br>
