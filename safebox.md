@@ -1,7 +1,7 @@
 safe box will encrypt your data and write it to a file in Local storage of your app<br> 
 generate key
 ~~~java
-String key = DeviceKeyGenerator.Generate(this);
+String key = DeviceKeyGenerator.Generate(this);// or you can generate key in your way
 ~~~
 make instance of safe box
 ~~~java
