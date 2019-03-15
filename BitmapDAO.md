@@ -30,3 +30,24 @@ for remove all saved bitmaps:(<b>becareful</b> when you are using this on EXTERN
 ~~~java
 bitmapDAO.RemoveAll();
 ~~~
+
+# Async use
+
+save:
+~~~java
+bitmapDAO.SaveAsync("filename", mBitmap, this, new onSaveCompleted() {
+        @Override
+        public void onSaveComplete() {
+
+        }
+});
+~~~
+load:
+~~~java
+bitmapDAO.LoadAsync("filename", TestActivity.this, new BitmapDAO.OnBitmapLoad() {
+    @Override
+    public void onBitmapLoad(final Bitmap bitmap) {
+        image.setImageBitmap(bitmap);
+    }
+});
+~~~
