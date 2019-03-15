@@ -1,3 +1,4 @@
+object DAO will save your object as .json file
 make instance:
 ~~~java
 ObjectDAO o = new ObjectDAO(this, GRepo.Mode.LOCAL);
